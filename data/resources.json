@@ -6784,6 +6784,23 @@
     "rank": 2
   },
   {
+    "id": "r-77881d40b1",
+    "title": "2026",
+    "url": "https://github.com/naganandy/graph-based-deep-learning-literature/blob/master/conference-publications/folders/years/2026/publications_neurips26/README.md",
+    "kind": "repo",
+    "provider": "github",
+    "access": "free",
+    "level": "unspecified",
+    "pedagogy": [],
+    "branches": [
+      "deep-learning",
+      "generative"
+    ],
+    "evidence": "Harvested from graph-dl.md",
+    "featured": false,
+    "source": "graph-dl.md"
+  },
+  {
     "id": "r-71d26396f9",
     "title": "2026",
     "url": "https://github.com/naganandy/graph-based-deep-learning-literature/blob/master/conference-publications/folders/years/2026/publications_icml26/README.md",
@@ -6810,6 +6827,24 @@
     "level": "unspecified",
     "pedagogy": [],
     "branches": [
+      "deep-learning",
+      "generative"
+    ],
+    "evidence": "Harvested from graph-dl.md",
+    "featured": false,
+    "source": "graph-dl.md"
+  },
+  {
+    "id": "r-d2e1744486",
+    "title": "2026",
+    "url": "https://github.com/naganandy/graph-based-deep-learning-literature/tree/master/conference-publications/folders/years/2026/publications_kdd26/README.md",
+    "kind": "repo",
+    "provider": "github",
+    "access": "free",
+    "level": "unspecified",
+    "pedagogy": [],
+    "branches": [
+      "classical-ml",
       "deep-learning",
       "generative"
     ],
@@ -6852,6 +6887,23 @@
     "source": "graph-dl.md"
   },
   {
+    "id": "r-fd51b79b7a",
+    "title": "2026",
+    "url": "https://github.com/naganandy/graph-based-deep-learning-literature/blob/master/conference-publications/folders/years/2026/publications_ijcai26/README.md",
+    "kind": "repo",
+    "provider": "github",
+    "access": "free",
+    "level": "unspecified",
+    "pedagogy": [],
+    "branches": [
+      "deep-learning",
+      "generative"
+    ],
+    "evidence": "Harvested from graph-dl.md",
+    "featured": false,
+    "source": "graph-dl.md"
+  },
+  {
     "id": "r-aaa9ddaeff",
     "title": "2026",
     "url": "https://github.com/naganandy/graph-based-deep-learning-literature/blob/master/conference-publications/folders/years/2026/publications_cvpr26/README.md",
@@ -6863,6 +6915,57 @@
     "branches": [
       "deep-learning",
       "computer-vision",
+      "generative"
+    ],
+    "evidence": "Harvested from graph-dl.md",
+    "featured": false,
+    "source": "graph-dl.md"
+  },
+  {
+    "id": "r-d9104dcf98",
+    "title": "2026",
+    "url": "https://github.com/naganandy/graph-based-deep-learning-literature/blob/master/conference-publications/folders/years/2026/publications_eccv26/README.md",
+    "kind": "repo",
+    "provider": "github",
+    "access": "free",
+    "level": "unspecified",
+    "pedagogy": [],
+    "branches": [
+      "deep-learning",
+      "generative"
+    ],
+    "evidence": "Harvested from graph-dl.md",
+    "featured": false,
+    "source": "graph-dl.md"
+  },
+  {
+    "id": "r-4829a4e4ea",
+    "title": "2026",
+    "url": "https://github.com/naganandy/graph-based-deep-learning-literature/blob/master/conference-publications/folders/years/2026/publications_acl26/README.md",
+    "kind": "repo",
+    "provider": "github",
+    "access": "free",
+    "level": "unspecified",
+    "pedagogy": [],
+    "branches": [
+      "deep-learning",
+      "generative"
+    ],
+    "evidence": "Harvested from graph-dl.md",
+    "featured": false,
+    "source": "graph-dl.md"
+  },
+  {
+    "id": "r-a91ffe4ba5",
+    "title": "2027",
+    "url": "https://github.com/naganandy/graph-based-deep-learning-literature/blob/master/conference-publications/folders/years/2027/publications_iclr27/README.md",
+    "kind": "repo",
+    "provider": "github",
+    "access": "free",
+    "level": "unspecified",
+    "pedagogy": [],
+    "branches": [
+      "deep-learning",
       "generative"
     ],
     "evidence": "Harvested from graph-dl.md",
@@ -8003,6 +8106,22 @@
     "evidence": "Harvested from awesome-nlp.md",
     "featured": false,
     "source": "awesome-nlp.md"
+  },
+  {
+    "id": "r-88291180b9",
+    "title": "arXiv:2611.40376",
+    "url": "https://arxiv.org/abs/2611.40376",
+    "kind": "paper",
+    "provider": "arxiv",
+    "access": "free",
+    "level": "unspecified",
+    "pedagogy": [],
+    "branches": [
+      "classical-ml"
+    ],
+    "evidence": "Harvested from awesome-ml.md",
+    "featured": false,
+    "source": "awesome-ml.md"
   },
   {
     "id": "r-6936ee9cb8",
@@ -21071,6 +21190,22 @@
     "audio_url": "https://sphinx.acast.com/p/open/s/6310c29b8aeabb0014b25f40/e/54a56ccbe4b0ab38fed9fc81%3A54a57bffe4b0fe1194167e61%3A56aa5a71fb36b15e28b8cded/media.mp3",
     "purpose": "interview",
     "rank": 12
+  },
+  {
+    "id": "r-2b05c95422",
+    "title": "OpenAI Researchers on Reinforcement Learning with Human Feedback",
+    "url": "https://www.youtube.com/watch?v=RkFS6-GwCxE",
+    "kind": "lecture-series",
+    "provider": "youtube",
+    "access": "free",
+    "level": "unspecified",
+    "pedagogy": [],
+    "branches": [
+      "rl"
+    ],
+    "evidence": "Harvested from awesome-rl.md",
+    "featured": false,
+    "source": "awesome-rl.md"
   },
   {
     "id": "r-1c65bd18c3",
